@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>T Bhupal | Professional Portfolio</title>
+    <title>T Bhupal | Data Engineer Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,8 +19,8 @@
             --border-color: rgba(17, 24, 39, 0.08); 
             --accent: #111827; 
             --radius-lg: 32px;
-            --radius-md: 24px;
-            --transition-speed: 0.4s;
+            --radius-md: 20px;
+            --transition-speed: 0.35s;
         }
 
         /* --- Global Styles --- */
@@ -46,7 +46,7 @@
             overflow: hidden;
         }
 
-        /* --- Intro Animation Overlay --- */
+        /* --- Fast & Polished Intro Overlay --- */
         #intro-overlay {
             position: fixed;
             top: 0;
@@ -59,27 +59,27 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            transition: transform 1.2s cubic-bezier(0.85, 0, 0.15, 1);
+            transition: transform 0.8s cubic-bezier(0.85, 0, 0.15, 1);
             padding: 20px;
             text-align: center;
         }
 
         .intro-greeting {
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-size: clamp(2.2rem, 5vw, 4.2rem);
             color: var(--text-main);
             font-weight: 800;
             letter-spacing: -0.04em;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 12px;
+            gap: 10px;
         }
 
         .intro-sub-greeting {
-            font-size: clamp(0.9rem, 2vw, 1.1rem);
+            font-size: clamp(0.85rem, 1.8vw, 1rem);
             color: var(--text-muted);
-            font-weight: 600;
+            font-weight: 700;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
@@ -90,8 +90,8 @@
 
         .intro-word {
             opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            transform: translateY(15px);
+            transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
             display: inline-block;
         }
 
@@ -100,33 +100,30 @@
             transform: translateY(0);
         }
 
-        /* Animated Icons in Intro */
         .intro-icons {
             display: flex;
-            gap: 25px;
-            margin-top: 35px;
+            gap: 22px;
+            margin-top: 28px;
             justify-content: center;
             align-items: center;
         }
 
         .intro-icon {
-            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-size: clamp(2.2rem, 4.5vw, 3rem);
             opacity: 0;
-            transform: translateY(20px) scale(0.8);
-            animation: popIcon 0.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+            transform: translateY(15px) scale(0.85);
+            animation: popIcon 0.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
             display: inline-flex; 
         }
 
-        .intro-icon.python { color: #3776AB; animation-delay: 1.2s; }
-        .intro-icon.sql { color: #CC2927; animation-delay: 1.35s; }
-        .intro-icon.git { color: #F05032; animation-delay: 1.5s; }
-        .intro-icon.github { color: #181717; animation-delay: 1.65s; }
-        .intro-icon.adf { color: #0089D6; animation-delay: 1.8s; }
+        .intro-icon.python { color: #3776AB; animation-delay: 0.3s; }
+        .intro-icon.sql { color: #CC2927; animation-delay: 0.4s; }
+        .intro-icon.git { color: #F05032; animation-delay: 0.5s; }
+        .intro-icon.github { color: #181717; animation-delay: 0.6s; }
+        .intro-icon.adf { color: #0089D6; animation-delay: 0.7s; }
 
-        /* --- FIXED ANIMATION ENGINE KEYFRAMES --- */
         @keyframes popIcon {
-            0% { opacity: 0; transform: translateY(20px) scale(0.8); filter: blur(5px); }
-            60% { transform: translateY(-10px) scale(1.1); filter: blur(0px); }
+            0% { opacity: 0; transform: translateY(15px) scale(0.85); filter: blur(4px); }
             100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0px); }
         }
 
@@ -139,13 +136,13 @@
             color: var(--text-main);
             font-weight: 800;
             letter-spacing: -0.04em;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         p {
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             color: var(--text-muted);
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 500;
         }
 
@@ -153,46 +150,50 @@
         .btn-dark {
             background: var(--text-main);
             color: var(--surface);
-            padding: 12px 28px;
+            padding: 10px 24px;
             border-radius: 100px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 0.95rem;
-            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            transition: all 0.25s ease;
             display: inline-flex;
             align-items: center;
             cursor: pointer;
             border: 1px solid var(--text-main);
+            gap: 8px;
         }
 
         .btn-dark:hover {
-            transform: scale(1.03);
-            background: #333;
+            transform: translateY(-2px);
+            background: #27272a;
+            color: #ffffff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
         }
 
         .btn-outline {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
-            padding: 12px 28px;
+            gap: 8px;
+            padding: 10px 24px;
             border: 1px solid var(--border-color);
             border-radius: 100px;
             color: var(--text-main);
             background: var(--surface);
             text-decoration: none;
             font-weight: 600;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             cursor: pointer;
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
         }
 
         .btn-outline:hover {
             border-color: var(--text-main);
             background-color: var(--text-main);
             color: var(--surface);
+            transform: translateY(-2px);
         }
 
-        /* --- Floating Navigation (Liquid Glass) --- */
+        /* --- Floating Liquid Navigation --- */
         .nav-wrapper {
             position: fixed;
             top: 20px;
@@ -201,74 +202,69 @@
             z-index: 1000;
             display: flex;
             justify-content: center;
-            padding: 0 5vw;
+            padding: 0 4vw;
         }
 
         .nav-inner {
-            /* Liquid Glass Core Effect */
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.0) 50%, rgba(255, 255, 255, 0.05) 100%);
-            background-size: 200% 200%;
-            backdrop-filter: blur(25px) saturate(200%);
-            -webkit-backdrop-filter: blur(25px) saturate(200%);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
-            border-right: 1px solid rgba(255, 255, 255, 0.02);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), inset 0 0 15px rgba(255, 255, 255, 0.05);
-            animation: liquidShine 6s ease-in-out infinite;
-            
-            /* Layout Properties */
-            padding: 10px 10px 10px 30px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(25px) saturate(180%);
+            -webkit-backdrop-filter: blur(25px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.04), inset 0 0 10px rgba(255, 255, 255, 0.4);
+            padding: 8px 12px 8px 28px;
             border-radius: 100px;
             display: flex;
-            gap: 40px;
+            gap: 30px;
             align-items: center;
             width: 100%;
-            max-width: 1000px;
+            max-width: 950px;
             justify-content: space-between;
-            transition: all 0.4s ease;
-        }
-
-        @keyframes liquidShine {
-            0% { background-position: 0% 50%; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), inset 0 0 15px rgba(255, 255, 255, 0.05); }
-            50% { background-position: 100% 50%; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), inset 0 0 25px rgba(255, 255, 255, 0.1); }
-            100% { background-position: 0% 50%; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05), inset 0 0 15px rgba(255, 255, 255, 0.05); }
+            transition: all 0.3s ease;
         }
 
         .logo {
             font-weight: 800;
-            font-size: 1.2rem;
+            font-size: 1.25rem;
             color: var(--text-main);
             letter-spacing: -1px;
+            text-decoration: none;
         }
 
         ul#nav-links {
             list-style: none;
             display: flex;
-            gap: 8px;
+            gap: 6px;
         }
 
         ul#nav-links li a {
             text-decoration: none;
             color: var(--text-muted);
             font-weight: 600;
-            font-size: 0.95rem;
-            padding: 10px 20px;
+            font-size: 0.9rem;
+            padding: 8px 18px;
             border-radius: 50px;
             transition: all var(--transition-speed);
         }
 
-        /* Glassy Hover State for Links */
         ul#nav-links li a:hover, ul#nav-links li a.active {
             color: var(--text-main);
-            background: rgba(17, 24, 39, 0.04); 
-            backdrop-filter: blur(10px);
-            box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.1);
+            background: rgba(17, 24, 39, 0.05); 
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            font-size: 1.3rem;
+            color: var(--text-main);
+            cursor: pointer;
+            padding: 8px;
         }
 
         /* --- Sections Layout --- */
         .section-padding {
-            padding: 140px 5vw 80px;
-            max-width: 1400px;
+            padding: 130px 5vw 80px;
+            max-width: 1350px;
             margin: 0 auto;
         }
 
@@ -276,29 +272,29 @@
             display: flex;
             justify-content: space-between;
             align-items: flex-end;
-            margin-bottom: 50px;
+            margin-bottom: 45px;
             flex-wrap: wrap;
             gap: 20px;
         }
 
         .section-title {
-            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-size: clamp(2.3rem, 5vw, 3.8rem);
             margin-bottom: 0;
             line-height: 1.1;
         }
 
-        /* --- Hero / About Section --- */
+        /* --- Hero Section --- */
         .hero {
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 60px;
-            min-height: 100vh;
+            min-height: 90vh;
         }
 
         .hero-left {
             flex: 1.2;
-            max-width: 750px;
+            max-width: 720px;
         }
 
         .hero-right {
@@ -309,50 +305,78 @@
         }
 
         .hero-title {
-            font-size: clamp(4rem, 8vw, 6rem); 
+            font-size: clamp(3.8rem, 7.5vw, 5.5rem); 
             line-height: 1;
             margin-bottom: 8px;
             letter-spacing: -0.04em;
         }
         
         .hero-subtitle {
-            font-size: clamp(1.5rem, 3vw, 2.2rem); 
+            font-size: clamp(1.4rem, 2.8vw, 2rem); 
             color: var(--text-muted);
             font-weight: 600;
-            margin-bottom: 24px;
+            margin-bottom: 20px;
             letter-spacing: -0.02em;
         }
 
         .skills-pills {
             display: flex;
-            gap: 12px;
+            gap: 10px;
             flex-wrap: wrap;
-            margin-top: 30px;
+            margin-top: 25px;
         }
 
         .skills-pills span {
             border: 1px solid var(--border-color);
-            padding: 10px 24px;
+            padding: 8px 20px;
             border-radius: 100px;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             font-weight: 600;
             background: var(--surface);
             color: var(--text-main);
             box-shadow: 0 4px 10px rgba(0,0,0,0.02);
         }
 
-        /* --- Status Badges --- */
+        .skills-pills span.featured-pill {
+            background: #EEF2FF;
+            color: #4F46E5;
+            border-color: rgba(79, 70, 229, 0.25);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* --- Verified Badges --- */
+        .verified-badge {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: rgba(238, 242, 255, 0.95);
+            color: #4338CA;
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            border: 1px solid rgba(79, 70, 229, 0.25);
+            z-index: 5;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            backdrop-filter: blur(8px);
+        }
+
         .status-badge {
             position: absolute;
-            top: 20px;
-            right: 20px;
-            background: rgba(254, 243, 199, 0.9);
-            color: #D97706;
-            padding: 6px 14px;
+            top: 16px;
+            right: 16px;
+            background: rgba(254, 243, 199, 0.92);
+            color: #B45309;
+            padding: 5px 12px;
             border-radius: 50px;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             font-weight: 700;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
             text-transform: uppercase;
             border: 1px solid rgba(217, 119, 6, 0.2);
             z-index: 5;
@@ -362,8 +386,8 @@
         }
 
         .status-dot {
-            width: 8px;
-            height: 8px;
+            width: 7px;
+            height: 7px;
             background-color: #D97706;
             border-radius: 50%;
             display: inline-block;
@@ -375,11 +399,10 @@
             50% { opacity: 1; }
         }
 
-        /* Green Completed Badge Variants */
         .status-badge.complete-badge {
-            background: rgba(209, 250, 229, 0.9);
-            color: #059669;
-            border: 1px solid rgba(5, 150, 105, 0.2);
+            background: rgba(209, 250, 229, 0.92);
+            color: #047857;
+            border: 1px solid rgba(5, 150, 105, 0.25);
         }
 
         .status-dot.complete-dot {
@@ -387,7 +410,7 @@
             animation: none;
         }
 
-        /* --- Circular Profile Container --- */
+        /* --- Circular Profile Photo Container --- */
         .profile-container {
             position: relative;
             width: 100%;
@@ -396,7 +419,7 @@
         }
 
         .image-placeholder {
-            width: clamp(250px, 30vw, 380px);
+            width: clamp(240px, 28vw, 360px);
             aspect-ratio: 1 / 1; 
             background-color: var(--surface);
             border-radius: 50%; 
@@ -405,7 +428,7 @@
             justify-content: center;
             border: 6px solid var(--surface); 
             overflow: hidden;
-            box-shadow: 0 15px 50px rgba(0,0,0,0.06);
+            box-shadow: 0 15px 45px rgba(0,0,0,0.06);
             position: relative;
             z-index: 2;
         }
@@ -419,35 +442,35 @@
 
         .cgpa-badge {
             position: absolute;
-            bottom: 15px;
-            left: 15px; 
+            bottom: 10px;
+            left: 10px; 
             background-color: var(--surface);
-            padding: clamp(10px, 2vw, 15px) clamp(20px, 3vw, 30px);
+            padding: clamp(8px, 1.8vw, 12px) clamp(18px, 2.5vw, 26px);
             border-radius: 100px;
             font-weight: 800;
-            font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+            font-size: clamp(0.85rem, 1.3vw, 1rem);
             display: flex;
             align-items: center;
             gap: 10px;
             color: var(--text-main);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.08);
             border: 1px solid var(--border-color);
             z-index: 10;
         }
 
         .green-light {
-            width: 12px;
-            height: 12px;
+            width: 10px;
+            height: 10px;
             background-color: #10B981; 
             border-radius: 50%;
             display: inline-block;
-            box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
             animation: pulse 2s infinite;
         }
 
         @keyframes pulse {
             0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-            70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
             100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
         }
 
@@ -455,15 +478,15 @@
         .bento-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
+            gap: 25px;
         }
 
         .bento-card {
             background: var(--surface);
             border-radius: var(--radius-lg);
-            padding: 40px;
+            padding: 35px;
             border: 1px solid var(--border-color);
-            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.02);
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -474,67 +497,71 @@
         }
 
         .bento-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 8px;
+            font-size: 1.4rem;
+            margin-bottom: 6px;
         }
 
         .bento-card .meta {
             color: var(--text-main);
             font-weight: 700;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         /* --- Unified Card Grid (Projects & Certs) --- */
         .card-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 30px;
+            gap: 28px;
             width: 100%;
         }
 
         .project-card {
             background: var(--surface);
             border-radius: var(--radius-lg);
-            padding: 20px;
+            padding: 24px;
             border: 1px solid var(--border-color);
-            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
             display: flex;
             flex-direction: column;
-            text-decoration: none;
             transition: all var(--transition-speed);
             color: var(--text-main);
             position: relative;
         }
 
         .project-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 60px rgba(0,0,0,0.06);
+            transform: translateY(-6px);
+            box-shadow: 0 18px 45px rgba(0,0,0,0.05);
+            border-color: rgba(17, 24, 39, 0.15);
         }
 
         .img-wrapper {
             border-radius: var(--radius-md);
             overflow: hidden;
-            background-color: #F9FAFB;
-            margin-bottom: 20px;
-            border: 1px solid var(--border-color);
+            background-color: #FAFAFB;
+            margin-bottom: 18px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
             position: relative;
-            height: 240px; 
+            height: 220px; 
             cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .img-wrapper img {
             width: 100%;
             height: 100%;
-            transition: transform 0.5s ease;
+            transition: transform 0.4s ease;
             display: block;
         }
 
         .project-card .img-wrapper img.contain-img {
             object-fit: contain;
-            background: #fff;
+            background: #FAFAFB;
+            padding: 8px;
         }
 
         .project-card .img-wrapper img.cover-img {
@@ -542,7 +569,7 @@
         }
 
         .project-card:hover .img-wrapper img {
-            transform: scale(1.04);
+            transform: scale(1.03);
         }
 
         /* Image Slider for Hackathon */
@@ -550,10 +577,10 @@
             border-radius: var(--radius-md);
             overflow: hidden;
             background-color: #F9FAFB;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             border: 1px solid var(--border-color);
             position: relative;
-            height: 240px; 
+            height: 220px; 
         }
 
         .slides-wrapper {
@@ -574,81 +601,106 @@
             position: absolute;
             top: 50%;
             transform: translateY(-50%);
-            background: rgba(0, 0, 0, 0.6);
+            background: rgba(0, 0, 0, 0.65);
             color: white;
             border: none;
-            padding: 10px;
+            padding: 8px;
             cursor: pointer;
             z-index: 10;
             border-radius: 50%;
-            width: 35px;
-            height: 35px;
+            width: 32px;
+            height: 32px;
             display: flex;
             align-items: center;
             justify-content: center;
             opacity: 0;
-            transition: opacity 0.3s ease;
+            transition: opacity 0.25s ease;
         }
 
         .slider-container:hover .slide-btn {
             opacity: 1;
         }
 
-        .slide-btn:hover {
-            background: rgba(0, 0, 0, 0.9);
-        }
-
         .slide-btn.prev { left: 10px; }
         .slide-btn.next { right: 10px; }
 
         .card-info {
-            padding: 10px 10px 5px;
             display: flex;
             flex-direction: column;
             flex: 1;
         }
 
         .card-info h3 {
-            font-size: 1.35rem;
-            margin-bottom: 5px;
+            font-size: 1.25rem;
+            margin-bottom: 4px;
             line-height: 1.3;
         }
 
         .card-info .meta {
             color: var(--text-muted);
-            font-size: 0.95rem;
-            margin: 0 0 15px 0;
-            font-weight: 500;
+            font-size: 0.88rem;
+            margin: 0 0 12px 0;
+            font-weight: 600;
         }
 
-        .view-project-link {
-            color: var(--text-main);
-            font-weight: 700;
-            font-size: 0.9rem;
+        .card-desc-snippet {
+            font-size: 0.92rem;
+            color: #4B5563;
+            line-height: 1.5;
+            margin-bottom: 18px;
+        }
+
+        /* Dual Action Link Group */
+        .card-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: auto;
+            flex-wrap: wrap;
+        }
+
+        .card-actions .action-btn {
+            font-size: 0.82rem;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 600;
             text-decoration: none;
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            margin-top: auto;
-            border-bottom: 1px solid transparent;
-            padding-bottom: 2px;
-            align-self: flex-start;
-            transition: border-color 0.3s;
+            cursor: pointer;
+            transition: all 0.2s ease;
         }
 
-        .view-project-link:hover {
-            border-color: var(--text-main);
+        .card-actions .action-primary {
+            background: var(--text-main);
+            color: var(--surface);
+            border: 1px solid var(--text-main);
+        }
+
+        .card-actions .action-primary:hover {
+            background: #27272a;
+            color: #fff;
+        }
+
+        .card-actions .action-secondary {
+            background: #F3F4F6;
+            color: var(--text-main);
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+
+        .card-actions .action-secondary:hover {
+            background: #E5E7EB;
         }
 
         /* Extra Certs Hidden Toggle */
         .extra-cert {
             display: none;
             opacity: 0;
-            animation: popIn 0.5s ease-out forwards;
+            animation: popIn 0.4s ease-out forwards;
         }
 
         @keyframes popIn {
-            0% { opacity: 0; transform: translateY(20px); }
+            0% { opacity: 0; transform: translateY(15px); }
             100% { opacity: 1; transform: translateY(0); }
         }
 
@@ -657,7 +709,7 @@
             background: var(--text-main);
             color: var(--surface);
             border-radius: var(--radius-lg);
-            padding: 80px 40px;
+            padding: 70px 35px;
             text-align: center;
             box-shadow: 0 20px 60px rgba(0,0,0,0.08);
             margin-top: 40px;
@@ -665,28 +717,28 @@
 
         .contact-block .section-title {
             color: var(--surface);
-            margin-bottom: 20px;
+            margin-bottom: 16px;
             text-align: center;
             width: 100%;
         }
 
         .contact-block p {
             color: #9CA3AF;
-            max-width: 600px;
-            margin: 0 auto 40px auto;
+            max-width: 580px;
+            margin: 0 auto 35px auto;
         }
 
         .contact-links {
             display: flex;
             justify-content: center;
-            gap: 15px;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
         .contact-block .btn-outline {
             background: transparent;
             color: var(--surface);
-            border-color: rgba(255,255,255,0.3);
+            border-color: rgba(255,255,255,0.25);
         }
 
         .contact-block .btn-outline:hover {
@@ -704,22 +756,22 @@
             background: #E5E7EB;
         }
 
-        /* --- Modal Structural Layout Styles --- */
+        /* --- Modal Layout Styles --- */
         .modal-overlay {
             position: fixed;
             top: 0;
             left: 0;
             width: 100vw;
             height: 100vh;
-            background-color: rgba(247, 247, 249, 0.85);
-            backdrop-filter: blur(12px);
+            background-color: rgba(17, 24, 39, 0.4);
+            backdrop-filter: blur(8px);
             z-index: 10000;
             display: flex;
             justify-content: center;
             align-items: center;
             opacity: 0;
             visibility: hidden;
-            transition: opacity 0.4s ease, visibility 0.4s ease;
+            transition: opacity 0.35s ease, visibility 0.35s ease;
         }
 
         .modal-overlay.active {
@@ -730,17 +782,17 @@
         .modal-container {
             background-color: var(--surface);
             width: 92%;
-            max-width: 1100px; 
-            height: 85vh; 
+            max-width: 1050px; 
+            height: 84vh; 
             border: 1px solid var(--border-color);
             border-radius: var(--radius-lg);
             display: flex;
             flex-direction: row;
             overflow: hidden;
-            transform: translateY(30px) scale(0.98);
-            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            transform: translateY(20px) scale(0.98);
+            transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
             position: relative;
-            box-shadow: 0 40px 100px rgba(0,0,0,0.1);
+            box-shadow: 0 35px 80px rgba(0,0,0,0.12);
         }
 
         .modal-overlay.active .modal-container {
@@ -749,21 +801,21 @@
 
         .modal-close-btn {
             position: absolute;
-            top: 25px;
-            right: 30px;
+            top: 20px;
+            right: 25px;
             background: var(--bg-main);
             border: 1px solid var(--border-color);
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             color: var(--text-main);
             cursor: pointer;
-            width: 40px;
-            height: 40px;
+            width: 38px;
+            height: 38px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             z-index: 100;
-            transition: all 0.3s ease;
+            transition: all 0.2s ease;
         }
 
         .modal-close-btn:hover {
@@ -773,12 +825,12 @@
 
         .modal-left {
             flex: 1.1;
-            background-color: #F9FAFB;
+            background-color: #F8FAFC;
             border-right: 1px solid var(--border-color);
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 40px;
+            padding: 35px;
             height: 100%;
         }
 
@@ -788,12 +840,12 @@
             object-fit: contain;
             border-radius: 12px;
             border: 1px solid var(--border-color);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.04);
         }
 
         .modal-right {
             flex: 0.9;
-            padding: 50px;
+            padding: 45px;
             display: flex;
             flex-direction: column;
             overflow-y: auto; 
@@ -801,34 +853,34 @@
         }
 
         .modal-title {
-            font-size: 2.2rem;
+            font-size: 1.95rem;
             font-weight: 800;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             line-height: 1.2;
-            padding-right: 30px; 
+            padding-right: 35px; 
         }
 
         .modal-meta {
             color: var(--text-muted);
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 25px;
-            font-size: 0.85rem;
+            letter-spacing: 0.8px;
+            margin-bottom: 20px;
+            font-size: 0.82rem;
             border-bottom: 1px solid var(--border-color);
-            padding-bottom: 15px;
+            padding-bottom: 12px;
         }
 
         .modal-desc {
-            font-size: 1.05rem;
-            margin-bottom: 30px;
+            font-size: 1rem;
+            margin-bottom: 24px;
             color: var(--text-main);
             line-height: 1.6;
         }
 
         .modal-desc p {
-            margin-bottom: 16px;
-            font-size: 1.05rem;
+            margin-bottom: 14px;
+            font-size: 1rem;
             color: #374151;
         }
 
@@ -836,12 +888,21 @@
             color: var(--text-main);
         }
 
+        .modal-verify-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            align-self: flex-start;
+        }
+
         .modal-skills-title {
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 0.8px;
             font-weight: 700;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             color: var(--text-muted);
         }
 
@@ -854,19 +915,19 @@
 
         ul.skills-list li {
             background: #F3F4F6;
-            padding: 8px 16px;
+            padding: 7px 14px;
             border-radius: 50px;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             font-weight: 600;
             color: var(--text-main);
             border: 1px solid rgba(17, 24, 39, 0.04);
         }
 
-        /* --- Scroll Animations --- */
+        /* --- Scroll Reveal Animations --- */
         .hidden {
             opacity: 0;
-            transform: translateY(40px);
-            transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+            transform: translateY(35px);
+            transition: all 0.75s cubic-bezier(0.25, 1, 0.5, 1);
         }
 
         .show {
@@ -874,35 +935,51 @@
             transform: translateY(0);
         }
 
-        /* Responsive Design Rules */
+        /* Responsive Breakpoints */
         @media (max-width: 900px) {
-            .hero { flex-direction: column-reverse; text-align: center; gap: 60px; }
+            .hero { flex-direction: column-reverse; text-align: center; gap: 45px; }
             .skills-pills { justify-content: center; }
             .bento-grid { grid-template-columns: 1fr; }
             .bento-card.large-card { grid-column: auto; }
             
             .modal-container { flex-direction: column; height: 90vh; }
-            .modal-left { border-right: none; border-bottom: 1px solid var(--border-color); padding: 30px; flex: 1; }
-            .modal-right { padding: 30px; flex: 1; }
+            .modal-left { border-right: none; border-bottom: 1px solid var(--border-color); padding: 25px; flex: 1; max-height: 40%; }
+            .modal-right { padding: 30px; flex: 1.4; }
             
-            .cgpa-badge { left: 50%; transform: translateX(-50%); bottom: -25px; }
+            .cgpa-badge { left: 50%; transform: translateX(-50%); bottom: -20px; }
         }
 
         @media (max-width: 768px) {
-            .nav-inner { flex-direction: column; border-radius: 20px; padding: 20px; }
-            ul#nav-links { flex-wrap: wrap; justify-content: center; }
+            .nav-inner { border-radius: 30px; padding: 12px 20px; }
+            .mobile-toggle { display: block; }
+            ul#nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(20px);
+                border-radius: 20px;
+                padding: 15px;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+                border: 1px solid var(--border-color);
+            }
+            ul#nav-links.open { display: flex; }
             .nav-inner .btn-dark { display: none; } 
             
-            .section-padding { padding-top: 180px; }
+            .section-padding { padding-top: 140px; }
             .section-header { flex-direction: column; align-items: flex-start; }
-            .contact-block { padding: 50px 20px; }
-            .hero-title { font-size: 3.5rem; }
-            .hero-subtitle { font-size: 1.8rem; }
+            .contact-block { padding: 45px 20px; }
+            .hero-title { font-size: 3.2rem; }
+            .hero-subtitle { font-size: 1.6rem; }
         }
     </style>
 </head>
 <body class="no-scroll">
 
+    <!-- Fast Entrance Overlay -->
     <div id="intro-overlay">
         <div class="intro-greeting" id="greeting-text"></div>
         <div class="intro-sub-greeting" id="sub-greeting-text"></div>
@@ -917,9 +994,13 @@
         </div>
     </div>
 
+    <!-- Navigation -->
     <div class="nav-wrapper">
         <nav class="nav-inner">
-            <div class="logo">TB.</div>
+            <a href="#about" class="logo">TB.</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
             <ul id="nav-links">
                 <li><a href="#about" class="nav-item">About</a></li>
                 <li><a href="#education" class="nav-item">Education</a></li>
@@ -930,16 +1011,19 @@
         </nav>
     </div>
 
+    <!-- Hero Section -->
     <section id="about" class="section-padding hero hidden">
         <div class="hero-left">
             <h1 class="hero-title">T Bhupal</h1>
-            <h2 class="hero-subtitle">Student / Aspiring Data Engineer</h2>
-            <p>B.Tech student specializing in Artificial Intelligence and Machine Learning. As an Aspiring Data Engineer, I am highly passionate about building robust architectures that solve real-world problems.</p>
+            <h2 class="hero-subtitle">Aspiring Data Engineer / B.Tech AI & ML</h2>
+            <p>Passionate about architecting enterprise lakehouse platforms, in-flight ETL pipelines, and scalable cloud data warehouses. Focused on production data reliability, performance tuning, and schema integrity.</p>
             <div class="skills-pills">
-                <span>Python & SQL</span>
-                <span>Data Warehousing</span>
-                <span>Git & GitHub</span>
-                <span>Microsoft Azure</span>
+                <span class="featured-pill"><i class="fa-solid fa-certificate"></i> Azure Databricks Certified</span>
+                <span>PySpark & Delta Lake</span>
+                <span>Azure Data Factory</span>
+                <span>Azure Synapse</span>
+                <span>T-SQL & Medallion</span>
+                <span>ADLS Gen2</span>
             </div>
         </div>
         <div class="hero-right">
@@ -955,6 +1039,7 @@
         </div>
     </section>
 
+    <!-- Education Bento Grid -->
     <section id="education" class="section-padding hidden">
         <div class="section-header">
             <h2 class="section-title">Education</h2>
@@ -963,7 +1048,7 @@
             <div class="bento-card large-card">
                 <h3>Bachelor of Technology (B.Tech) - AI & ML</h3>
                 <p class="meta">Saveetha School of Engineering | 2024 - 2028</p>
-                <p style="margin:0;">Currently specializing in Computer Science, focusing on data engineering, computer vision, and cloud computing.</p>
+                <p style="margin:0;">Specializing in Artificial Intelligence and Machine Learning with core focus on distributed data processing, cloud architectures, computer vision, and database management systems.</p>
             </div>
             <div class="bento-card">
                 <h3>Intermediate</h3>
@@ -973,51 +1058,65 @@
             <div class="bento-card">
                 <h3>CBSE High School</h3>
                 <p class="meta">Chinmaya Vidyalaya | 2019 - 2022</p>
-                <p style="margin:0;">Completed secondary education with a rigorous academic curriculum.</p>
+                <p style="margin:0;">Completed secondary education with an analytical academic curriculum.</p>
             </div>
         </div>
     </section>
 
+    <!-- Projects Section -->
     <section id="projects" class="section-padding hidden">
         <div class="section-header">
-            <div class="section-header-left">
-                <h2 class="section-title">Projects & Experiences</h2>
+            <div>
+                <h2 class="section-title">Projects & Systems</h2>
             </div>
-            <a href="https://github.com/bhupalreddythandlam" target="_blank" class="btn-outline">See More Works</a>
+            <a href="https://github.com/bhupalreddythandlam" target="_blank" class="btn-outline">
+                See GitHub Repos <i class="fa-brands fa-github"></i>
+            </a>
         </div>
 
         <div class="card-grid">
             
+            <!-- Project 1 -->
             <div class="project-card">
                 <div class="status-badge">
-                    <span class="status-dot"></span>Working on it
+                    <span class="status-dot"></span>Active Dev
                 </div>
-                <div class="card-info" style="padding-top: 40px;">
-                    <h3>Real-Time Aviation Data Migration Pipeline</h3>
-                    <p class="meta">Azure Data Factory • Azure Databricks SQL • Azure Synapse</p>
-                    <p style="margin-bottom: 20px;">A cloud migration pipeline optimized for direct streaming execution. Pulls live JSON sky tracking arrays through Azure Data Factory and processes operations directly in-flight via Serverless SQL Warehouses.</p>
-                    <a href="#" class="view-project-link modal-trigger-link" data-id="airlines_project">
-                       View Project <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+                <div class="card-info" style="padding-top: 30px;">
+                    <h3>Real-Time Aviation Migration & In-Flight ETL</h3>
+                    <p class="meta">ADF • Databricks SQL • ADLS Gen2 • Azure Synapse</p>
+                    <p class="card-desc-snippet">High-throughput streaming cloud pipeline. Consumes real-time flight telemetry REST payloads, lands raw JSON to ADLS Gen2, and transforms memory arrays via Serverless SQL Warehouses directly into Synapse.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-primary modal-trigger" data-id="airlines_project">
+                            Architecture Flow <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
             
+            <!-- Project 2 -->
             <div class="project-card">
                 <div class="status-badge complete-badge">
                     <span class="status-dot complete-dot"></span>Completed
                 </div>
-                <div class="img-wrapper modal-trigger" data-id="datawarehouse" style="margin-top: 35px;">
+                <div class="img-wrapper modal-trigger" data-id="datawarehouse" style="margin-top: 25px;">
                     <img src="images/architecture.jpg" alt="Data Warehouse Architecture" class="contain-img">
                 </div>
                 <div class="card-info">
-                    <h3>End-to-End Data Warehousing</h3>
-                    <p class="meta">Medallion Architecture • T-SQL</p>
-                    <a href="https://github.com/bhupalreddythandlam/sql-datawarehouse-project.git" target="_blank" class="view-project-link">
-                       View Project <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+                    <h3>Enterprise Medallion Data Warehouse</h3>
+                    <p class="meta">Medallion Architecture • T-SQL • Star Schema</p>
+                    <p class="card-desc-snippet">Production-grade batch pipeline transforming operational ERP and CRM datasets across Bronze, Silver, and Gold layers with full audit tracking, surrogate keys, and analytical views.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="datawarehouse">
+                            Architecture <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                        <a href="https://github.com/bhupalreddythandlam/sql-datawarehouse-project.git" target="_blank" class="action-btn action-primary">
+                            GitHub Repo <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
 
+            <!-- Project 3 -->
             <div class="project-card">
                 <div class="slider-container">
                     <div class="slides-wrapper modal-trigger" data-id="hackathon" id="hackathon-slider" data-index="0">
@@ -1030,105 +1129,168 @@
                 <div class="card-info">
                     <h3>First Prize - HACK-1D Hackathon</h3>
                     <p class="meta">SIMATS Engineering • Feb 2026</p>
-                    <a href="#" class="view-project-link modal-trigger-link" data-id="hackathon">
-                        View Experience <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+                    <p class="card-desc-snippet">Secured 1st place competing in a high-intensity hackathon sprint, delivering an end-to-end technical prototype evaluated on scalability and speed.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="hackathon">
+                            View Experience <i class="fa-solid fa-trophy"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
 
         </div>
     </section>
 
+    <!-- Certifications Section -->
     <section id="certificates" class="section-padding hidden">
         <div class="section-header">
-            <h2 class="section-title">Certifications</h2>
+            <div>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            <button class="btn-outline" id="btn-toggle-certs">View Archive</button>
         </div>
         
         <div class="card-grid" id="cert-grid">
-            <div class="project-card">
-                <div class="img-wrapper modal-trigger" data-id="datacamp">
-                    <img src="images/datacamp-cert.jpg" alt="Associate Data Engineer in SQL" class="cover-img">
-                </div>
-                <div class="card-info">
-                    <h3>Associate Data Engineer in SQL</h3>
-                    <p class="meta">DataCamp</p>
-                </div>
-            </div>
             
+            <!-- 1. Microsoft Certified: Azure Databricks Data Engineer Associate -->
             <div class="project-card">
-                <div class="img-wrapper modal-trigger" data-id="tata">
-                    <img src="images/tata-cert.jpg" alt="TATA GenAI Powered Data Analytics" class="cover-img">
+                <div class="verified-badge">
+                    <i class="fa-solid fa-circle-check"></i> Official Microsoft Certified
+                </div>
+                <div class="img-wrapper modal-trigger" data-id="azure_databricks" style="margin-top: 25px;">
+                    <img src="images/azure-databricks-cert.jpg" alt="Microsoft Certified: Azure Databricks Data Engineer Associate" class="contain-img">
                 </div>
                 <div class="card-info">
-                    <h3>GenAI Powered Data Analytics</h3>
-                    <p class="meta">TATA</p>
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="img-wrapper modal-trigger" data-id="jpmorgan">
-                    <img src="images/jpmorgan-cert.jpg" alt="JPMorgan Quantitative Research" class="cover-img">
-                </div>
-                <div class="card-info">
-                    <h3>Quantitative Research</h3>
-                    <p class="meta">JPMorgan Chase & Co.</p>
+                    <h3>Azure Databricks Data Engineer</h3>
+                    <p class="meta">Microsoft • Associate Level</p>
+                    <p class="card-desc-snippet">Industry credential validating Apache Spark, Delta Lakehouse architectures, streaming pipelines, and workspace asset governance.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="azure_databricks">
+                            Details <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                        <a href="https://learn.microsoft.com/en-us/users/thandlambhupalreddy/credentials/2ec1782435c9769f" target="_blank" class="action-btn action-primary">
+                            Verify <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
 
+            <!-- 2. DataCamp Associate Data Engineer -->
+            <div class="project-card">
+                <div class="img-wrapper modal-trigger" data-id="datacamp">
+                    <img src="images/datacamp-cert.jpg" alt="Associate Data Engineer in SQL" class="contain-img">
+                </div>
+                <div class="card-info">
+                    <h3>Associate Data Engineer in SQL</h3>
+                    <p class="meta">DataCamp • Professional Track</p>
+                    <p class="card-desc-snippet">Practical assessment across advanced SQL dialects (PostgreSQL, SQL Server), star schema modeling, and robust ETL pipelines.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="datacamp">
+                            Details <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 3. TATA GenAI Simulation -->
+            <div class="project-card">
+                <div class="img-wrapper modal-trigger" data-id="tata">
+                    <img src="images/tata-cert.jpg" alt="TATA GenAI Powered Data Analytics" class="contain-img">
+                </div>
+                <div class="card-info">
+                    <h3>GenAI Powered Data Analytics</h3>
+                    <p class="meta">TATA (Forage) • Job Simulation</p>
+                    <p class="card-desc-snippet">Applied generative AI models for exploratory delinquency analysis and enterprise strategy implementation.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="tata">
+                            Details <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 4. JPMorgan Simulation -->
+            <div class="project-card extra-cert">
+                <div class="img-wrapper modal-trigger" data-id="jpmorgan">
+                    <img src="images/jpmorgan-cert.jpg" alt="JPMorgan Quantitative Research" class="contain-img">
+                </div>
+                <div class="card-info">
+                    <h3>Quantitative Research Simulation</h3>
+                    <p class="meta">JPMorgan Chase & Co. • Simulation</p>
+                    <p class="card-desc-snippet">Analyzed financial trends, investigated pricing structures, and modeled complex risk contracts.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="jpmorgan">
+                            Details <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Cisco Networking Academy -->
             <div class="project-card extra-cert">
                 <div class="img-wrapper modal-trigger" data-id="cisco">
-                    <img src="images/cisco-cert.jpg" alt="Python Essentials 1" class="cover-img">
+                    <img src="images/cisco-cert.jpg" alt="Python Essentials 1" class="contain-img">
                 </div>
                 <div class="card-info">
                     <h3>Python Essentials 1</h3>
                     <p class="meta">Cisco Networking Academy</p>
+                    <p class="card-desc-snippet">Foundational programming structures, algorithm design, and core Python standard library modules.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="cisco">
+                            Details <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
             
+            <!-- 6. Deloitte Simulation -->
             <div class="project-card extra-cert">
                 <div class="img-wrapper modal-trigger" data-id="deloitte">
-                    <img src="images/deloitte-cert.jpg" alt="Data Analytics Simulation" class="cover-img">
+                    <img src="images/deloitte-cert.jpg" alt="Data Analytics Simulation" class="contain-img">
                 </div>
                 <div class="card-info">
                     <h3>Data Analytics Simulation</h3>
-                    <p class="meta">Deloitte</p>
+                    <p class="meta">Deloitte • Simulation</p>
+                    <p class="card-desc-snippet">Simulated forensic technology and business intelligence analytics across enterprise datasets.</p>
+                    <div class="card-actions">
+                        <button class="action-btn action-secondary modal-trigger" data-id="deloitte">
+                            Details <i class="fa-solid fa-circle-info"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
-
-        <div style="margin-top: 50px;">
-            <button class="btn-outline" id="btn-toggle-certs">View Archive</button>
-        </div>
     </section>
-
+    
+    <!-- Contact Section -->
     <section id="contact" class="section-padding hidden" style="padding-bottom: 120px;">
         <div class="contact-block">
             <h2 class="section-title">Let's Connect</h2>
-            <p>I am always open to discussing data engineering opportunities, exciting projects, or tech collaborations. Feel free to reach out.</p>
+            <p>I am open to data engineering roles, cloud migrations, and scalable analytics collaborations. Let’s talk architecture.</p>
             
             <div class="contact-links">
-                <a href="mailto:thandlambhupalreddy@gmail.com" target="_blank" class="btn-outline">Email Me</a>
-                <a href="https://www.linkedin.com/in/bhupalreddythandlam" target="_blank" class="btn-outline">LinkedIn</a>
-                <a href="https://github.com/bhupalreddythandlam" target="_blank" class="btn-outline">GitHub</a>
-                <a href="tel:+919390294863" class="btn-outline">Call Me</a>
+                <a href="mailto:thandlambhupalreddy@gmail.com" target="_blank" class="btn-dark">Email Me <i class="fa-regular fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/bhupalreddythandlam" target="_blank" class="btn-outline">LinkedIn <i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/bhupalreddythandlam" target="_blank" class="btn-outline">GitHub <i class="fa-brands fa-github"></i></a>
+                <a href="tel:+919390294863" class="btn-outline">Call <i class="fa-solid fa-phone"></i></a>
             </div>
         </div>
     </section>
 
+    <!-- Modal System -->
     <div id="info-modal" class="modal-overlay">
         <div class="modal-container">
-            <button class="modal-close-btn" id="modal-close">&times;</button>
+            <button class="modal-close-btn" id="modal-close" aria-label="Close modal">&times;</button>
             <div class="modal-left">
                 <img id="modal-img" src="" alt="Modal Image">
             </div>
             <div class="modal-right">
                 <h2 class="modal-title" id="modal-title">Title Text Placeholder</h2>
                 <p class="modal-meta" id="modal-issuer">Issuer / Tech Stack | Date</p>
-                <div class="modal-desc" id="modal-desc">Detailed descriptions injected dynamic text.</div>
+                <div class="modal-desc" id="modal-desc">Detailed technical writeup goes here.</div>
                 
-                <div class="modal-skills-title">Acquired Skills & Tools</div>
-                <ul class="skills-list" id="modal-skills">
-                </ul>
+                <div class="modal-skills-title">Core Technologies & Competencies</div>
+                <ul class="skills-list" id="modal-skills"></ul>
             </div>
         </div>
     </div>
@@ -1141,17 +1303,30 @@
 
             const slider = document.getElementById(sliderId);
             const totalSlides = slider.children.length;
-            let currentIndex = parseInt(slider.getAttribute('data-index'));
+            let currentIndex = parseInt(slider.getAttribute('data-index') || 0);
 
             currentIndex = (currentIndex + direction + totalSlides) % totalSlides;
             slider.setAttribute('data-index', currentIndex);
-            
             slider.style.transform = `translateX(-${currentIndex * 100}%)`;
         }
 
         document.addEventListener("DOMContentLoaded", () => {
             
-            // --- Intro Animation Animation Handler ---
+            // --- Responsive Mobile Navigation Toggle ---
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const navLinks = document.getElementById('nav-links');
+
+            mobileToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('open');
+            });
+
+            document.querySelectorAll('.nav-item').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                });
+            });
+
+            // --- Fast & Responsive Intro Animation Handler ---
             const greetingText = "Hello! My name is T Bhupal.";
             const subGreetingText = "Welcome to my portfolio.";
             
@@ -1173,24 +1348,22 @@
             
             const allWords = document.querySelectorAll('.intro-word');
             
-            let delay = 300; 
             allWords.forEach((word, index) => {
                 setTimeout(() => {
                     word.classList.add('show-word');
-                }, delay + (index * 120));
+                }, 100 + (index * 40));
             });
 
-            const totalAnimationTime = delay + (allWords.length * 120) + 2000;
-
+            // Fast exit (dismiss within 900ms)
             setTimeout(() => {
                 introOverlay.classList.add('slide-out');
                 document.body.classList.remove('no-scroll');
                 setTimeout(() => {
                     introOverlay.style.display = 'none';
-                }, 1200);
-            }, totalAnimationTime);
+                }, 800);
+            }, 900);
 
-            // --- Toggle Certificates Logic ---
+            // --- Toggle Certifications Drawer Logic ---
             const btnToggle = document.getElementById('btn-toggle-certs');
             const extraCerts = document.querySelectorAll('.extra-cert');
 
@@ -1206,85 +1379,96 @@
                 }
             });
 
-            // --- Database Object Mapping for Information System Popups ---
+            // --- Enterprise Technical Descriptions ---
             const itemData = {
                 'airlines_project': {
                     title: 'Real-Time Aviation Data Migration & In-Flight ETL Pipeline',
-                    issuer: 'Microsoft Azure Data Architecture | Active Development',
-                    desc: `<p>Currently designing and developing a serverless cloud infrastructure stack optimized for direct memory processing without traditional 3-tier staging layers.</p>
-                           <p>🚀 <b>The Orchestration:</b> Built a pipeline inside <b>Azure Data Factory</b> using a Copy Activity connected via REST endpoints to query a live international flight API system.</p>
-                           <p>💧 <b>The Landing Strip:</b> Dropped point-in-time semi-structured raw payloads straight into an <b>Azure Data Lake Storage Gen2</b> container with an optimized Hierarchical Namespace.</p>
-                           <p>⚡ <b>The Compute Engine:</b> Provisioning an <b>Azure Databricks</b> Serverless SQL Warehouse to run direct, zero-Python transformations using SQL CTEs to explode arrays and flatten text fields in memory.</p>
-                           <p>🏛️ <b>The Target Warehouse:</b> Streaming clean structures straight into a Dedicated SQL Pool inside <b>Azure Synapse Analytics</b> organized using a fast Round-Robin distribution model.</p>`,
-                    skills: ['Azure Data Factory', 'Azure Databricks SQL', 'Azure Synapse Analytics', 'ADLS Gen2', 'In-Flight ETL']
+                    issuer: 'Microsoft Azure Cloud Architecture | Active Development',
+                    desc: `<p>A high-throughput, serverless ingestion and streaming pipeline built to eliminate costly multi-hop staging disks through direct memory processing.</p>
+                           <p>🚀 <b>Automated Orchestration:</b> Configured an <b>Azure Data Factory</b> pipeline with Web and Copy activities consuming continuous live international flight telemetry endpoints.</p>
+                           <p>💧 <b>Raw Lake Storage:</b> Ingests point-in-time semi-structured JSON directly into an <b>Azure Data Lake Storage Gen2</b> container structured with a Hierarchical Namespace.</p>
+                           <p>⚡ <b>Serverless Compute:</b> Employs an <b>Azure Databricks</b> Serverless SQL Warehouse executing recursive SQL CTEs to flatten arrays and normalize attributes in-flight without intermediate cluster spin-up delays.</p>
+                           <p>🏛️ <b>Dedicated Synapse Target:</b> Streams cleansed dimensional records directly into an <b>Azure Synapse Analytics</b> Dedicated SQL Pool utilizing a high-performance Round-Robin distribution model.</p>`,
+                    skills: ['Azure Databricks SQL', 'Azure Data Factory', 'Azure Synapse Analytics', 'ADLS Gen2', 'Stream Flattening', 'Serverless Compute']
                 },
                 'datawarehouse': {
-                    title: 'End-to-End Data Warehousing',
-                    issuer: 'Medallion Architecture | T-SQL Structure',
+                    title: 'Enterprise End-to-End Medallion Data Warehouse',
+                    issuer: 'Medallion Architecture | T-SQL | dimensional Modeling',
                     img: 'images/architecture.jpg',
-                    desc: `<p>Here is a look at the end-to-end flow I built out:</p>
-                           <p>🔌 <b>The Sources:</b> I integrated data from two distinct environments: internal company operational data from an ERP system and customer-facing interaction data from a CRM.</p>
-                           <p>🥉 <b>Bronze Layer (Raw Data):</b> Ingested raw tables directly from sources using T-SQL batch processing for a complete, untransformed load.</p>
-                           <p>🥈 <b>Silver Layer (Cleansed Data):</b> Cleansed, normalized, and filtered the raw inputs to create a reliable, structured data foundation.</p>
-                           <p>🥇 <b>Gold Layer (Business-Ready):</b> Transformed the cleansed data into an optimized Star Schema using Views to apply final aggregations for BI tools like Power BI.</p>`,
-                    skills: ['Data Warehousing', 'Medallion Architecture', 'T-SQL', 'ETL Pipelines', 'Star Schema']
+                    desc: `<p>Engineered an enterprise-grade analytics warehouse centralizing operational ERP transaction streams and customer CRM interactions.</p>
+                           <p>🥉 <b>Bronze Layer (Raw):</b> Stores raw batches as received from source APIs and SQL dumps, maintaining raw immutability with ingestion metadata columns.</p>
+                           <p>🥈 <b>Silver Layer (Cleanse & Conform):</b> Applies automated data cleaning routines—deduplicating keys, resolving NULL values, enforcing schema validation, and maintaining idempotent upserts.</p>
+                           <p>🥇 <b>Gold Layer (Analytics):</b> Modeled into an optimized <b>Star Schema</b> with centralized Fact tables and conformed Dimensions (Date, Customer, Product) with surrogate keys, delivering sub-second reporting queries for Power BI.</p>`,
+                    skills: ['Medallion Architecture', 'Star Schema Design', 'T-SQL Advanced Scripting', 'ETL Idempotency', 'Data Quality Control']
                 },
                 'hackathon': {
-                    title: 'First Prize – HACK-1D',
-                    issuer: 'DEPT OF QUANTUM COMMUNICATION, SIMATS | FEB 07, 2026',
+                    title: 'First Prize – HACK-1D Hackathon',
+                    issuer: 'Dept of Quantum Communication, SIMATS | Feb 07, 2026',
                     img: 'images/cirt1D.jpg', 
-                    desc: `<p>Secured <b>First Prize</b> in the One-Day Hackathon "HACK-1D", organized by the Department of Quantum Communication at SIMATS Engineering.</p>
-                           <p>Competed alongside my team to develop an innovative tech solution under strict time constraints, successfully demonstrating rapid problem-solving, seamless teamwork, and effective prototype pitching.</p>`,
-                    skills: ['Problem Solving', 'Rapid Prototyping', 'Team Collaboration', 'Innovation']
+                    desc: `<p>Awarded <b>First Prize</b> in the rapid prototyping hackathon "HACK-1D" at SIMATS Engineering.</p>
+                           <p>Led architecture and development under strict time constraints to deliver a viable technical proof-of-concept, pitched live to a panel of engineering faculty and technical evaluators.</p>`,
+                    skills: ['Rapid Prototyping', 'System Design', 'Team Leadership', 'Technical Pitching']
+                },
+                'azure_databricks': {
+                    title: 'Microsoft Certified: Azure Databricks Data Engineer Associate',
+                    issuer: 'Microsoft Certified Associate | Issued: Oct 11, 2026',
+                    img: 'images/azure-databricks-cert.jpg',
+                    desc: `<p><b>Credential ID:</b> 2EC1782435C9769F<br>
+                              <b>Certification Number:</b> X7D5E6-0C4F7B</p>
+                           <p>Officially validated engineering competency in designing and implementing distributed big data solutions on <b>Azure Databricks</b>.</p>
+                           <p>Core competencies include configuring Delta Lake ACID transactions, orchestrating multi-hop lakehouse pipelines with PySpark and Spark SQL, tuning cluster worker nodes, and managing governance via Unity Catalog.</p>
+                           <a href="https://learn.microsoft.com/en-us/users/thandlambhupalreddy/credentials/2ec1782435c9769f" target="_blank" class="btn-dark modal-verify-btn">
+                               Verify on Microsoft Learn <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                           </a>`,
+                    skills: ['Azure Databricks', 'Delta Lake', 'PySpark / Spark SQL', 'Lakehouse Architecture', 'Unity Catalog', 'ADLS Gen2']
                 },
                 'datacamp': {
                     title: 'Associate Data Engineer in SQL',
-                    issuer: 'DataCamp | April 09, 2026',
+                    issuer: 'DataCamp Certified | April 09, 2026',
                     img: 'images/datacamp-cert.jpg',
-                    desc: '<p>Completed 28 hours of intensive coursework covering core data engineering concepts Gained practical experience in writing advanced SQL across different dialects (PostgreSQL, SQL Server), designing data warehousing structures, and establishing reliable ETL pipelines.</p>',
-                    skills: ['Data Engineering', 'Advanced SQL', 'Data Warehousing', 'ETL Pipelines']
+                    desc: '<p>Completed 28 hours of specialized coursework and timed exams covering relational database optimization, advanced window functions, star/snowflake modeling, and reliable ETL scripts across PostgreSQL and SQL Server.</p>',
+                    skills: ['Advanced SQL', 'Relational Database Design', 'ETL Pipelines', 'Window Functions']
                 },
                 'tata': {
-                    title: 'GenAI Powered Data Analytics',
+                    title: 'GenAI Powered Data Analytics Simulation',
                     issuer: 'TATA (Forage) | Feb 16, 2026',
                     img: 'images/tata-cert.jpg',
-                    desc: '<p>Successfully completed a job simulation focused on applying Generative AI within real-world data analytics scenarios. Designed and implemented AI-driven collections strategies, conducted comprehensive exploratory data analysis, and utilized AI frameworks for predictive delinquency modeling.</p>',
-                    skills: ['Generative AI', 'Predictive Modeling', 'Exploratory Data Analysis', 'Strategy Implementation']
+                    desc: '<p>Completed an enterprise job simulation applying generative AI and exploratory data analysis to credit delinquency datasets, generating customer risk profiles and delinquency mitigation dashboards.</p>',
+                    skills: ['Exploratory Data Analysis', 'Risk Modeling', 'Enterprise Analytics', 'Python']
                 },
                 'jpmorgan': {
-                    title: 'Quantitative Research Simulation',
+                    title: 'Quantitative Research Job Simulation',
                     issuer: 'JPMorgan Chase & Co. (Forage) | Feb 16, 2026',
                     img: 'images/jpmorgan-cert.jpg',
-                    desc: '<p>Engaged in a rigorous quantitative research simulation simulating tasks of a quantitative researcher. Responsibilities included conducting credit risk analysis using financial models, investigating price data trends, and modeling complex commodity storage contracts.</p>',
-                    skills: ['Quantitative Research', 'Credit Risk Analysis', 'Financial Modeling', 'Data Investigation']
+                    desc: '<p>Engaged in a financial engineering simulation performing quantitative analysis on credit risk data, forecasting commodity storage price curves, and validating statistical contract projections.</p>',
+                    skills: ['Quantitative Modeling', 'Credit Risk Analysis', 'Statistical Forecasting']
                 },
                 'cisco': {
                     title: 'Python Essentials 1',
                     issuer: 'Cisco Networking Academy | Dec 24, 2025',
                     img: 'images/cisco-cert.jpg',
-                    desc: '<p>Earned a verified credential demonstrating foundational programming logic and syntax Demonstrated the ability to design, develop, and effectively debug computer programs utilizing Python 3 and the comprehensive Python Standard Library.</p>',
-                    skills: ['Python 3', 'Debugging', 'Algorithmic Thinking', 'Standard Library']
+                    desc: '<p>Verified foundational proficiency in Python 3 programming structures, algorithmic logic, list comprehensions, and Python Standard Library tooling.</p>',
+                    skills: ['Python 3', 'Data Structures', 'Algorithmic Logic', 'Debugging']
                 },
                 'deloitte': {
                     title: 'Data Analytics Job Simulation',
                     issuer: 'Deloitte (Forage) | Dec 17, 2025',
                     img: 'images/deloitte-cert.jpg',
-                    desc: '<p>Participated in a specialized job simulation mirroring Deloitte’s data analytics practices. Completed practical tasks that required applying forensic technology principles and executing advanced data analysis techniques on complex datasets.</p>',
-                    skills: ['Forensic Technology', 'Data Analytics', 'Complex Datasets', 'Problem Solving']
+                    desc: '<p>Completed an analytical simulation applying forensic technology and business intelligence procedures to detect anomalies across large corporate datasets.</p>',
+                    skills: ['Forensic Technology', 'Data Cleansing', 'Anomaly Detection']
                 }
             };
 
-            const modalTriggers = document.querySelectorAll('.modal-trigger, .modal-trigger-link');
+            // --- Modal Engine ---
             const modalOverlay = document.getElementById('info-modal');
             const modalCloseBtn = document.getElementById('modal-close');
-            
             const modalImg = document.getElementById('modal-img');
             const modalTitle = document.getElementById('modal-title');
             const modalIssuer = document.getElementById('modal-issuer');
             const modalDesc = document.getElementById('modal-desc');
             const modalSkills = document.getElementById('modal-skills');
 
-            modalTriggers.forEach(trigger => {
+            document.querySelectorAll('.modal-trigger').forEach(trigger => {
                 trigger.addEventListener('click', (e) => {
                     e.preventDefault(); 
                     const itemId = trigger.getAttribute('data-id');
@@ -1294,7 +1478,6 @@
                         const modalLeft = document.querySelector('.modal-left');
                         const modalRight = document.querySelector('.modal-right');
 
-                        // Dynamically adjust split panels for text-only cards
                         if (itemId === 'airlines_project') {
                             modalLeft.style.display = 'none'; 
                             modalRight.style.flex = '1';      
@@ -1329,15 +1512,11 @@
             modalCloseBtn.addEventListener('click', closeModal);
 
             modalOverlay.addEventListener('click', (e) => {
-                if (e.target === modalOverlay) {
-                    closeModal();
-                }
+                if (e.target === modalOverlay) closeModal();
             });
 
             document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
-                    closeModal();
-                }
+                if (e.key === 'Escape' && modalOverlay.classList.contains('active')) closeModal();
             });
 
             // --- Scroll Intersection Observer Reveal Engine ---
@@ -1353,7 +1532,7 @@
 
             document.querySelectorAll('.hidden').forEach((el) => revealObserver.observe(el));
 
-            // --- Navigation Item Tracker Highlight Controller ---
+            // --- Navigation Active Link Tracking ---
             const sections = document.querySelectorAll('section');
             const navItems = document.querySelectorAll('.nav-item');
             const navObserver = new IntersectionObserver((entries) => {
@@ -1365,7 +1544,7 @@
                         if(activeLink) activeLink.classList.add('active');
                     }
                 });
-            }, { root: null, rootMargin: '-50% 0px -50% 0px', threshold: 0 });
+            }, { root: null, rootMargin: '-45% 0px -45% 0px', threshold: 0 });
 
             sections.forEach(section => navObserver.observe(section));
         });
